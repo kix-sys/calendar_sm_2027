@@ -2,7 +2,7 @@ import fitz
 import re
 from datetime import datetime, timedelta
 
-doc = fitz.open("kalender_2027.pdf")
+doc = fitz.open("calendar_sm_2027.pdf")
 
 # Halaman PDF yang berisi kalender bulanan (index halaman dimulai dari 0)
 month_pages = {
